@@ -106,6 +106,6 @@ modules:
         sha256: a1087da3817f0a429351100eafb26b1e9c4163437f9d7f3c62948428593184c2
         x-checker-data:
           type: anitya
-          project-id: 389740
+          project-id: 393196
           stable-only: true
           url-template: https://tuneline.app/downloads/tuneline-$version-linux-x86_64.tar.gz
