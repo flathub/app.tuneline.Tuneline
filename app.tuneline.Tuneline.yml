@@ -102,8 +102,8 @@ modules:
       - install -Dm644 share/icons/hicolor/512x512/apps/app.tuneline.Tuneline.png /app/share/icons/hicolor/512x512/apps/app.tuneline.Tuneline.png
     sources:
       - type: archive
-        url: https://tuneline.app/downloads/tuneline-1.0.112-linux-x86_64.tar.gz
-        sha256: a1087da3817f0a429351100eafb26b1e9c4163437f9d7f3c62948428593184c2
+        url: https://tuneline.app/downloads/tuneline-1.0.113-linux-x86_64.tar.gz
+        sha256: f0ee0f14cf5350219b51c6f8e1d64151fca823c17f06128361ac3bdc1c0b14d5
         x-checker-data:
           type: anitya
           project-id: 389740
